@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FacadePattern/FacadePattern.csproj" Id="8200c9f1-5937-46be-bca6-3e174c280046" />
+  <Project Path="SingletonPattern/SingletonPattern.csproj" />
+</Solution>

@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\facades\\enrollmentfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\facades\\enrollmentfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\facades\\certificatefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\facades\\certificatefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\subsystems\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\subsystems\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\subsystems\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\subsystems\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\subsystems\\certificateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\subsystems\\certificateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\subsystems\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\subsystems\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\facadepattern\\subsystems\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8200C9F1-5937-46BE-BCA6-3E174C280046}|FacadePattern\\FacadePattern.csproj|solutionrelative:facadepattern\\subsystems\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\singletonpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|solutionrelative:singletonpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\singletonpattern\\appconfigs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|solutionrelative:singletonpattern\\appconfigs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\singletonpattern\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|solutionrelative:singletonpattern\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|c:\\users\\asrock\\documents\\github\\fptu-swd392-design.pattern-csharp\\designpattern\\singletonpattern\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FABC0CC8-7E79-3D9B-8D56-17C4207BB104}|SingletonPattern\\SingletonPattern.csproj|solutionrelative:singletonpattern\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CertificateFacade.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Facades\\CertificateFacade.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Facades\\CertificateFacade.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Facades\\CertificateFacade.cs",
+              "RelativeToolTip": "FacadePattern\\Facades\\CertificateFacade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:11:55.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Program.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Program.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Program.cs",
+              "RelativeToolTip": "FacadePattern\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:56:31.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnrollmentFacade.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Facades\\EnrollmentFacade.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Facades\\EnrollmentFacade.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Facades\\EnrollmentFacade.cs",
+              "RelativeToolTip": "FacadePattern\\Facades\\EnrollmentFacade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:10:04.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\PaymentService.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Subsystems\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\PaymentService.cs",
+              "RelativeToolTip": "FacadePattern\\Subsystems\\PaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:07:16.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\AuthService.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Subsystems\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\AuthService.cs",
+              "RelativeToolTip": "FacadePattern\\Subsystems\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:06:53.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CertificateService.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\CertificateService.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Subsystems\\CertificateService.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\CertificateService.cs",
+              "RelativeToolTip": "FacadePattern\\Subsystems\\CertificateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:09:38.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\CourseService.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Subsystems\\CourseService.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\CourseService.cs",
+              "RelativeToolTip": "FacadePattern\\Subsystems\\CourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:07:54.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\NotificationService.cs",
+              "RelativeDocumentMoniker": "FacadePattern\\Subsystems\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\FacadePattern\\Subsystems\\NotificationService.cs",
+              "RelativeToolTip": "FacadePattern\\Subsystems\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:08:16.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "SingletonPattern\\CourseRepository.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\CourseRepository.cs",
+              "RelativeToolTip": "SingletonPattern\\CourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:53:28.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\Logger.cs",
+              "RelativeDocumentMoniker": "SingletonPattern\\Logger.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\Logger.cs",
+              "RelativeToolTip": "SingletonPattern\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:52:59.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\Program.cs",
+              "RelativeDocumentMoniker": "SingletonPattern\\Program.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\Program.cs",
+              "RelativeToolTip": "SingletonPattern\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:52:55.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppConfigs.cs",
+              "DocumentMoniker": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\AppConfigs.cs",
+              "RelativeDocumentMoniker": "SingletonPattern\\AppConfigs.cs",
+              "ToolTip": "C:\\Users\\ASROCK\\Documents\\GitHub\\fptu-swd392-design.pattern-csharp\\DesignPattern\\SingletonPattern\\AppConfigs.cs",
+              "RelativeToolTip": "SingletonPattern\\AppConfigs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:52:32.575Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

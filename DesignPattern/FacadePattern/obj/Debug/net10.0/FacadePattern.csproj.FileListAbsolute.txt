@@ -1,0 +1,14 @@
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\bin\Debug\net10.0\FacadePattern.exe
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\bin\Debug\net10.0\FacadePattern.deps.json
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\bin\Debug\net10.0\FacadePattern.runtimeconfig.json
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\bin\Debug\net10.0\FacadePattern.dll
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\bin\Debug\net10.0\FacadePattern.pdb
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\FacadePattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\FacadePattern.AssemblyInfoInputs.cache
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\FacadePattern.AssemblyInfo.cs
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\FacadePattern.csproj.CoreCompileInputs.cache
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\FacadePattern.dll
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\refint\FacadePattern.dll
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\FacadePattern.pdb
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\FacadePattern.genruntimeconfig.cache
+C:\Users\ASROCK\Documents\GitHub\fptu-swd392-design.pattern-csharp\DesignPattern\FacadePattern\obj\Debug\net10.0\ref\FacadePattern.dll
