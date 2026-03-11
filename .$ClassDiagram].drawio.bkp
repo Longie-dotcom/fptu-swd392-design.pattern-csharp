@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Page-1" id="aDEfgOlhIKgL1RcnYkQd">
+    <mxGraphModel dx="1426" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=34.666666666666664;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="AppConfig" vertex="1">
+          <mxGeometry height="217.66666666666666" width="223" x="407" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-2" parent="hTlyBAG61_b_0TPTR1gd-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-static AppConfig _instance" vertex="1">
+          <mxGeometry height="35" width="223" y="34.666666666666664" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-3" parent="hTlyBAG61_b_0TPTR1gd-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string AppName" vertex="1">
+          <mxGeometry height="35" width="223" y="69.66666666666666" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-4" parent="hTlyBAG61_b_0TPTR1gd-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Version" vertex="1">
+          <mxGeometry height="35" width="223" y="104.66666666666666" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-5" parent="hTlyBAG61_b_0TPTR1gd-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+static AppConfig Instance" vertex="1">
+          <mxGeometry height="35" width="223" y="139.66666666666666" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-6" parent="hTlyBAG61_b_0TPTR1gd-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="223" y="174.66666666666666" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-7" parent="hTlyBAG61_b_0TPTR1gd-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-AppConfig()" vertex="1">
+          <mxGeometry height="35" width="223" y="182.66666666666666" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-8" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36.8;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="Logger" vertex="1">
+          <mxGeometry height="192.8" width="221" x="660" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-9" parent="hTlyBAG61_b_0TPTR1gd-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-static Logger _instance" vertex="1">
+          <mxGeometry height="37" width="221" y="36.8" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-10" parent="hTlyBAG61_b_0TPTR1gd-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+static Logger Instance" vertex="1">
+          <mxGeometry height="37" width="221" y="73.8" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-11" parent="hTlyBAG61_b_0TPTR1gd-8" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="221" y="110.8" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-12" parent="hTlyBAG61_b_0TPTR1gd-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-Logger()" vertex="1">
+          <mxGeometry height="37" width="221" y="118.8" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-13" parent="hTlyBAG61_b_0TPTR1gd-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+Log(string message)" vertex="1">
+          <mxGeometry height="37" width="221" y="155.8" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-14" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=33.142857142857146;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;" value="CourseRepository" vertex="1">
+          <mxGeometry height="239.14285714285714" width="220" x="150" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-15" parent="hTlyBAG61_b_0TPTR1gd-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-static CourseRepository _instance" vertex="1">
+          <mxGeometry height="33" width="220" y="33.142857142857146" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-16" parent="hTlyBAG61_b_0TPTR1gd-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-List&lt;string&gt; courses" vertex="1">
+          <mxGeometry height="33" width="220" y="66.14285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-17" parent="hTlyBAG61_b_0TPTR1gd-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+static CourseRepository Instance" vertex="1">
+          <mxGeometry height="33" width="220" y="99.14285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-18" parent="hTlyBAG61_b_0TPTR1gd-14" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="220" y="132.14285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-19" parent="hTlyBAG61_b_0TPTR1gd-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="-CourseRepository()" vertex="1">
+          <mxGeometry height="33" width="220" y="140.14285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-20" parent="hTlyBAG61_b_0TPTR1gd-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+AddCourse(string course)" vertex="1">
+          <mxGeometry height="33" width="220" y="173.14285714285714" as="geometry" />
+        </mxCell>
+        <mxCell id="hTlyBAG61_b_0TPTR1gd-21" parent="hTlyBAG61_b_0TPTR1gd-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ListCourses()" vertex="1">
+          <mxGeometry height="33" width="220" y="206.14285714285714" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
